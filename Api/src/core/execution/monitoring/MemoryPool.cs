@@ -41,7 +41,7 @@ internal class MemoryPool
         currentPool?.registeredObjects.ForEach(FreeInstance);
         currentPool?.registeredObjects.Clear();
 
-        // Katrix: waits for the frame first, so that nodes freed by QueueFree are not counted as orphans.
+        // Siderion: waits for the frame first, so that nodes freed by QueueFree are not counted as orphans.
         if (OrphanMonitor != null)
             _ = await GodotObjectExtensions.SyncProcessFrame;
         StopMonitoring();

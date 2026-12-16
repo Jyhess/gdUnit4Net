@@ -1,12 +1,12 @@
-# Builds the gdUnit4.api package of this fork for Katrix and attaches it to a GitHub release of the tag.
-# Run by pushing a tag katrix-v<version> on branch katrix/5.0 (a pull request to katrix/5.0 runs only the pipe tests); the version is GdUnitAPIVersion of ProjectVersions.props.
-name: Katrix package
+# Builds the gdUnit4.api package of this fork for Siderion and attaches it to a GitHub release of the tag.
+# Run by pushing a tag siderion-v<version> on branch siderion/5.0 (a pull request to siderion/5.0 runs only the pipe tests); the version is GdUnitAPIVersion of ProjectVersions.props.
+name: Siderion package
 
 on:
   push:
-    tags: ["katrix-v*"]
+    tags: ["siderion-v*"]
   pull_request:
-    branches: ["katrix/5.0"]
+    branches: ["siderion/5.0"]
 
 permissions:
   contents: write
